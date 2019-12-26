@@ -2,7 +2,7 @@ Welcome to the CareDirection-Server wiki!
 
 **API 명세서**
 
-BASE URL : localhost:3080
+BASE URL : localhost:3000
 
 * 회원관리
   * [로그인](로그인)
