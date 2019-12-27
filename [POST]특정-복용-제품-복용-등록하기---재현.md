@@ -14,12 +14,12 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 ### 응답 바디
 
-#### child 사용자 추가 성공
+#### 특정 제품 복용 등록 성공
 
 ```json
 {
     "status": 201,
-    "message": "사용자 복용 등록 성공"
+    "message": "복용 등록 성공"
 }
 ```
 
