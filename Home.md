@@ -8,7 +8,7 @@ BASE URL : localhost:3000
   * [[POST] 로그인 - 승희](로그인)
   * [[POST] 회원 가입 - 승희](회원가입)
   * [[POST] 아이디 중복확인 - 승희](아이디중복확인)
-  * [[PUT] 닉네임 수정 - 승희](닉네임수정)
+  * [[PUT] 닉네임 수정 - 승희](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPUT%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%88%98%EC%A0%95---%EC%8A%B9%ED%9D%AC)
 
 * 회원관리-child사용자
   * [[GET]유저 관리 리스트 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%9C%A0%EC%A0%80-%EA%B4%80%EB%A6%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8---%EC%9E%AC%ED%98%84)
