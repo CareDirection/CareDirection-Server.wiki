@@ -51,8 +51,7 @@ NONE
 ```json
 {
     "status": 500,
-    "message": "서버 내부 에러",
-    "data": null
+    "message": "서버 내부 에러"
 }
 ```
 ------
