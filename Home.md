@@ -51,7 +51,7 @@ BASE URL : localhost:3000
   * [최저가 정보](최저가정보)
 
 * 성분학습-성분리스트
-  * [성분학습 - 성분리스트](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%84%B1%EB%B6%84%ED%95%99%EC%8A%B5-%EC%84%B1%EB%B6%84%EB%A6%AC%EC%8A%A4%ED%8A%B8--_%EB%8B%A4%EC%9D%80)
+  * [[GET] 성분학습 - 성분리스트](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%84%B1%EB%B6%84%ED%95%99%EC%8A%B5-%EC%84%B1%EB%B6%84%EB%A6%AC%EC%8A%A4%ED%8A%B8--_%EB%8B%A4%EC%9D%80)
   * [특정성분정보](특정성분정보)
 
 * 성분학습-효능리스트
