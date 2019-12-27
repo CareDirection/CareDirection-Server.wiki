@@ -21,7 +21,7 @@ BASE URL : localhost:3000
 
 * 홈
   * [[GET]성분 그래프 정보 가져오기 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%84%B1%EB%B6%84-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0---%EC%9E%AC%ED%98%84)
-  * [기능 성분 정보](기능성분정보)
+  * [[GET]기능 성분 가져오기](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EA%B8%B0%EB%8A%A5-%EC%84%B1%EB%B6%84-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0---%EC%9E%AC%ED%98%84)
 * 홈-상세
   * [나의 성분 진단(성분상세)](나의성분진단)
   * [케어 받는 기능(기능상세)](케어받는기능)
