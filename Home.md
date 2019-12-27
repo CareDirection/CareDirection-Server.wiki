@@ -52,7 +52,7 @@ BASE URL : localhost:3000
 
 * 성분학습-성분리스트
   * [[GET] 성분학습 - 성분리스트 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%84%B1%EB%B6%84%ED%95%99%EC%8A%B5-%EC%84%B1%EB%B6%84%EB%A6%AC%EC%8A%A4%ED%8A%B8--_%EB%8B%A4%EC%9D%80)
-  * [특정성분정보](특정성분정보)
+  * [[GET] 특정성분정보 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%ED%8A%B9%EC%A0%95%EC%84%B1%EB%B6%84%EC%A0%95%EB%B3%B4-_%EB%8B%A4%EC%9D%80)
 
 * 성분학습-효능리스트
   * [효능 리스트](효능리스트)
