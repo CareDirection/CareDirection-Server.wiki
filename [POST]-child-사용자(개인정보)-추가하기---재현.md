@@ -26,6 +26,8 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 #### child 사용자 추가 성공
 
+재발급 된 token 발행 (클라에서 token 교체)
+
 ```json
 {
     "status": 201,
