@@ -13,7 +13,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 ```
 
 ### 요청 바디
-여자일 때 childuser_gender = 0
+여자일 때 childuser_gender = 0  
 남자일 때 childuser_gender = 1
 ```json
 {
