@@ -30,7 +30,7 @@ BASE URL : localhost:3000
 * 복용관리
   * [상품 검색 - 복용제품 추가](상품검색-복용제품추가)
   * [현재 복용제품 리스트](현재복용제품리스트)
-  * [복용제품 등록 위한 정보](복용제품 등록 위한 정보)
+  * [복용제품 등록 위한 정보](복용제품등록위한정보)
   * [[POST] 현재 복용제품 추가 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%ED%98%84%EC%9E%AC%EB%B3%B5%EC%9A%A9%EC%A0%9C%ED%92%88%EC%B6%94%EA%B0%80-_%EB%8B%A4%EC%9D%80)
   * [현재 복용제품 정보수정](현재복용제품정보수정)
   * [[DELETE] 현재 복용 제품 삭제하기 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BDELETE%5D%ED%98%84%EC%9E%AC-%EB%B3%B5%EC%9A%A9-%EC%A0%9C%ED%92%88-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0---%EC%9E%AC%ED%98%84)
