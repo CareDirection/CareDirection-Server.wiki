@@ -29,23 +29,14 @@ NONE
 ```json
 {
     "status": 200,
-    "message": "",
+    "message": "성분학습리스트 성공",
     "data": {
-        "": ""
+        "nutrient_name": "홍삼"
     }
 }
 ```
 #### 실패
 
-* 입력값에 Null Value
-
-```json
-{
-    "status": 400,
-    "message": "",
-    "data": null
-}
-```
 * INTERNAL SERVER ERROR
 
 ```json
