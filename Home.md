@@ -13,7 +13,7 @@ BASE URL : localhost:3000
 * 회원관리-child사용자
   * [유저 관리 리스트](유저관리리스트)
   * [[POST] child 사용자(개인정보) 추가하기 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-child-%EC%82%AC%EC%9A%A9%EC%9E%90(%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4)-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0---%EC%9E%AC%ED%98%84)
-  * [사용자 삭제](사용자삭제)
+  * [[DELETE] child사용자 삭제]([DELETE] child사용자 삭제)
 
 * 설문조사
   * [개인정보 설문조사](개인정보설문조사)
