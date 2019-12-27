@@ -36,8 +36,9 @@
 
 ```json
 {
-    "status": 403,
-    "message": "유효하지 않은 token 입니다."
+    "status": 400,
+    "message": "입력값에 Null Value",
+    "data": null
 }
 ```
 
