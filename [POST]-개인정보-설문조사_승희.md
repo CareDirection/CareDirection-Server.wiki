@@ -29,7 +29,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 ### 응답 바디
 
-#### 설문조사 성공
+#### 개인정보 설문조사 성공
 
 ```json
 {
