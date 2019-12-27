@@ -5,10 +5,10 @@ Welcome to the CareDirection-Server wiki!
 BASE URL : localhost:3000
 
 * 회원관리
-  * [[POST]로그인 - 승희](로그인)
-  * [[POST]회원 가입 - 승희](회원가입)
-  * [[POST]아이디 중복확인 - 승희](아이디중복확인)
-  * [[PUT]닉네임 수정 - 승희](닉네임수정)
+  * [[POST] 로그인 - 승희](로그인)
+  * [[POST] 회원 가입 - 승희](회원가입)
+  * [[POST] 아이디 중복확인 - 승희](아이디중복확인)
+  * [[PUT] 닉네임 수정 - 승희](닉네임수정)
 
 * 회원관리-child사용자
   * [[GET]유저 관리 리스트 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%9C%A0%EC%A0%80-%EA%B4%80%EB%A6%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8---%EC%9E%AC%ED%98%84)
@@ -16,16 +16,16 @@ BASE URL : localhost:3000
   * [[DELETE] child사용자 삭제 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BDELETE%5D-child%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%82%AD%EC%A0%9C---%EC%9E%AC%ED%98%84)
 
 * 설문조사
-  * [[POST]개인정보 설문조사 - 승희](개인정보설문조사)
-  * [[POST]라이프사이클 설문조사 - 승희](라이프사이클설문조사)
+  * [[POST] 개인정보 설문조사 - 승희](개인정보설문조사)
+  * [[POST] 라이프사이클 설문조사 - 승희](라이프사이클설문조사)
 
 * 홈
   * [[GET]성분 그래프 정보 가져오기 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%84%B1%EB%B6%84-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0---%EC%9E%AC%ED%98%84)
   * [[GET]기능 성분 가져오기 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EA%B8%B0%EB%8A%A5-%EC%84%B1%EB%B6%84-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0---%EC%9E%AC%ED%98%84)
 * 홈-상세
-  * [[GET]나의 성분 진단(성분상세) - 승희](나의성분진단)
-  * [[GET]케어 받는 기능(기능상세) - 승희](케어받는기능)
-  * [[GET]기능 전체 리스트(기능상세) - 승희](기능전체리스트)
+  * [[GET] 나의 성분 진단(성분상세) - 승희](나의성분진단)
+  * [[GET] 케어 받는 기능(기능상세) - 승희](케어받는기능)
+  * [[GET] 기능 전체 리스트(기능상세) - 승희](기능전체리스트)
 
 * 복용관리
   * [상품 검색 - 복용제품 추가](상품검색-복용제품추가)
@@ -34,7 +34,7 @@ BASE URL : localhost:3000
   * [[POST] 현재 복용제품 추가 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%ED%98%84%EC%9E%AC%EB%B3%B5%EC%9A%A9%EC%A0%9C%ED%92%88%EC%B6%94%EA%B0%80-_%EB%8B%A4%EC%9D%80)
   * [현재 복용제품 정보수정](현재복용제품정보수정)
   * [[DELETE] 현재 복용 제품 삭제하기 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BDELETE%5D%ED%98%84%EC%9E%AC-%EB%B3%B5%EC%9A%A9-%EC%A0%9C%ED%92%88-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0---%EC%9E%AC%ED%98%84)
-  * [[GET]특정 복용제품정보 가져오기(팝업) - 승희](특정복용제품정보가져오기(팝업))
+  * [[GET] 특정 복용제품정보 가져오기(팝업) - 승희](특정복용제품정보가져오기(팝업))
   * [[DELETE] 특정 복용 제품 복용 취소 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BDELETE%5D-%ED%8A%B9%EC%A0%95-%EB%B3%B5%EC%9A%A9-%EC%A0%9C%ED%92%88-%EB%B3%B5%EC%9A%A9-%EC%B7%A8%EC%86%8C---%EC%9E%AC%ED%98%84)
   * [[POST] 특정 복용제품 복용등록 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D%ED%8A%B9%EC%A0%95-%EB%B3%B5%EC%9A%A9-%EC%A0%9C%ED%92%88-%EB%B3%B5%EC%9A%A9-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0---%EC%9E%AC%ED%98%84)
 
