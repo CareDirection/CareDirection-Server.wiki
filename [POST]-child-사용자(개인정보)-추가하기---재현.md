@@ -19,7 +19,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 {
     "childuser_name": "엄마",
     "childuser_gender": "0",
-    "childuser_birth": "0603yang"
+    "childuser_birth": "1996"
 }
 ```
 
