@@ -40,7 +40,7 @@ BASE URL : localhost:3000
 * 상품
   * [상품 탭 리스트](상품탭리스트)
   * [성분,기능성분 검색](성분,기능성분검색)
-  * [특정 성분 케디의 기준 목록](특정 성분 케디의 기준 목록)
+  * [특정 성분 케디의 기준 목록](https://github.com/CareDirection/CareDirection-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%84%B1%EB%B6%84-%EC%BC%80%EB%94%94%EC%9D%98-%EA%B8%B0%EC%A4%80-%EB%AA%A9%EB%A1%9D)
   * [특정 성분 케디의 기준 상세](특정성분케디의기준상세)
   * [제품의 기준 필터 제공](제품의기준필터제공)
 
