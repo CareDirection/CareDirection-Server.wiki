@@ -13,11 +13,12 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 ```
 
 ### 요청 바디
-
+여자일 때 childuser_gender = 0
+남자일 때 childuser_gender = 1
 ```json
 {
-    "childuser_name": "0603yang",
-    "childuser_gender": "1234",
+    "childuser_name": "엄마",
+    "childuser_gender": "0",
     "childuser_birth": "0603yang"
 }
 ```
