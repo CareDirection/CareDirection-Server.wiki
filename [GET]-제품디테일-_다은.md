@@ -16,7 +16,7 @@ NONE
 
 
 ### 응답 바디
-
+| image_key |  제품 이미지  | String |  이미지 url 전송  |
 
 
 #### 성공
