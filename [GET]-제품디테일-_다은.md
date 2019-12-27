@@ -20,8 +20,6 @@ NONE
 
 
 #### 성공
-- 제품의 이미지, 회사명, 제품명, 몇 정인지, 가격, 
-3가지 기준과 값, 특징, 섭취방법, 성분정보, 첨가물, 주의사항
 ```json
 {
     "status": 200,
@@ -32,16 +30,20 @@ NONE
         "product_name" : "트리플 오메가-3",
         "product_quantity_count" : "30",
         "product_quantity_price" : "16750",
-        "product_standard1" : "",
-        "product_standard2" : "",
-        "product_standard3" : "",
-        "product_standard1_value" : "",
-        "product_standard2_value" : "",
-        "product_standard3_value" : "",
-        "product_detail_name" : "",
-
-        "product_additives" : "",
-        "product_cautions" : ""
+        "product_standard1" : "효능",
+        "product_standard2" : "흡수율",
+        "product_standard3" : "개별포장",
+        "product_standard1_value" : "1100mg",
+        "product_standard2_value" : "EE",
+        "product_standard3_value" : "O",
+        "product_features_name" : "-알레스카 자연산 대구\n-첨단 분자 종류\n-글루텐,유제품,계란,땅콩 없음",
+        "product_daily_dose" : "1일 1회,1회 1정 섭취",
+        "product_detail_name" : "열량"
+        "product_detail_value" : "13kcal"
+        "product_detail_child_name" : "-열량(지방)"
+        "product_detail_child_value" : "11kcal"
+        "product_additives" : "젤라틴(생선/캡슐원료)\n글리세린(식물성/캡슐원료)",
+        "product_cautions" : "-절대 권장량을 초과하여 섭취하지 마십시오\n-아래의 경우에 해당할 시에는 의사와.."
     }
 }
 ```
