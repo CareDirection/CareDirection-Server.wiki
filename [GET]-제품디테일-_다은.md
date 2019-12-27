@@ -13,7 +13,7 @@ NONE
 ```
 
 ### 요청 쿼리
-
+product_idx
 
 ### 응답 바디
 
@@ -23,6 +23,13 @@ NONE
 | product_company_name |      |     |     |
 | product_name |    |     |     |
 | product_quantity_count |    |     |     |
+| product_quantity_price  |    |     |     |
+| product_standard1  |    |     |     |
+| product_standard2  |    |     |     |
+| product_standard3  |    |     |     |
+| product_standard1_value  |    |     |     |
+| product_standard2_value  |    |     |     |
+| product_standard3_value  |    |     |     |
 |   |    |     |     |
 |   |    |     |     |
 |   |    |     |     |
