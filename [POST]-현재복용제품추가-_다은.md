@@ -13,9 +13,12 @@
 ```
 
 ### 요청 바디
+- 알람시간 24시간 기준(ex. 17시)
 ```json
 {
-    "
+    "dose_daily_quantity" : "20",
+    "dose_start_date" : "20191228",
+    "dose_alarm" : "17"
 }
 ```
 
@@ -30,7 +33,8 @@
     "message": "현재복용제품추가 성공",
 }
 ```
-#### 현재복용제품추가 실패 - 입력값이 null value 인 경우
+#### 현재복용제품추가 실패
+* 입력값이 null value 인 경우
 
 ```json
 {
@@ -40,7 +44,7 @@
 }
 ```
 
-#### INTERNAL SERVER ERROR
+* INTERNAL SERVER ERROR
 
 ```json
 {
