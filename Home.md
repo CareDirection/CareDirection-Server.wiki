@@ -5,7 +5,7 @@ Welcome to the CareDirection-Server wiki!
 BASE URL : localhost:3000
 
 * 회원관리
-  * [[POST] 로그인 - 승희]([POST]로그인-승희)
+  * [[POST] 로그인 - 승희]([POST] 로그인 - 승희)
   * [[POST] 회원 가입 - 승희](회원가입)
   * [[POST] 아이디 중복확인 - 승희](아이디중복확인)
   * [[PUT] 닉네임 수정 - 승희](닉네임수정)
