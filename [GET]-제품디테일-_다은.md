@@ -16,8 +16,15 @@ NONE
 
 
 ### 응답 바디
-| image_key |  제품 이미지  | String |  이미지 url 전송  |
 
+| key | 설명   | 타입 | 비고 |
+| ------ | ------ | ------ | --------- |
+| image_key |  제품 이미지  | String |  이미지 url 전송  |
+| product_company_name |      |     |     |
+| product_name |    |     |     |
+| product_quantity_count |    |     |     |
+|   |    |     |     |
+|   |    |     |     |
 
 #### 성공
 ```json
