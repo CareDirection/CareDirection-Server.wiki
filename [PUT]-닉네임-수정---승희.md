@@ -12,11 +12,16 @@
 Application: token
 ```
 
+#### 요청 값 설명
+| key | 설명   | 타입 | 비고 |
+| ------ | ------ | ------ | --------- |
+| user_name |  user의 닉네임  | String |     |
+
 ### 요청 바디
 
 ```json
 {
-    "nickname" : "송이버섯"
+    "user_name" : "송이버섯"
 }
 ```
 
