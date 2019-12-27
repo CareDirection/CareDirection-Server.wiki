@@ -19,21 +19,25 @@ product_idx
 
 | key | 설명   | 타입 | 비고 |
 | ------ | ------ | ------ | --------- |
-| image_key |  제품 이미지  | String |  이미지 url 전송  |
-| product_company_name |      |     |     |
-| product_name |    |     |     |
-| product_quantity_count |    |     |     |
-| product_quantity_price  |    |     |     |
-| product_standard1  |    |     |     |
-| product_standard2  |    |     |     |
-| product_standard3  |    |     |     |
-| product_standard1_value  |    |     |     |
-| product_standard2_value  |    |     |     |
-| product_standard3_value  |    |     |     |
-|   |    |     |     |
-|   |    |     |     |
-|   |    |     |     |
-|   |    |     |     |
+| image_key |  제품 이미지  | String |  이미지 url 전송, NON-NULL  |
+| product_company_name |   회사명   |  String   |  NON-NULL   |
+| product_name |  제품명  |  String      |  NON-NULL   |
+| product_quantity_count |  몇 정인지   |  INT   |  NON-NULL   |
+| product_quantity_price  |  가격   | INT    | NON-NULL    |
+| product_standard1  |  성분별 케디기준1  |  String      |  효능,NON-NULL  |
+| product_standard2  |  성분별 케디기준2  | String       |  NON-NULL   |
+| product_standard3  |  성분별 케디기준3  |  String      | NON-NULL    |
+| product_standard1_value  |  성분별 케디기준 값1  | String       |  NON-NULL   |
+| product_standard2_value  |  성분별 케디기준 값2  | String       |  NON-NULL   |
+| product_standard3_value  | 성분별 케디기준 값3   | String       |  NON-NULL   |
+| product_features_name  |  제품특징  | String       |  NON-NULL   |
+| product_daily_dose  |  섭취방법  | String       |  NON-NULL   |
+| product_detail_name  |  성분정보 이름  | String       |  NON-NULL   |
+| product_detail_value  |  성분정보 값  | String       |  NON-NULL   |
+| product_detail_child_name  |  성분정보 서브이름  | String       |  NON-NULL   |
+| product_detail_child_value  |  성분정보 서브값  | String       |  NON-NULL   |
+| product_additives  |  첨가물  | String       |  NON-NULL   |
+| product_cautions  |  주의사항  | String       |  NON-NULL  |
 
 #### 성공
 ```json
