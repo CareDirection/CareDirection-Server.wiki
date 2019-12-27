@@ -16,8 +16,8 @@ BASE URL : localhost:3000
   * [[DELETE] child사용자 삭제 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BDELETE%5D-child%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%82%AD%EC%A0%9C---%EC%9E%AC%ED%98%84)
 
 * 설문조사
-  * [[POST] 개인정보 설문조사 - 승희](개인정보설문조사)
-  * [[POST] 라이프사이클 설문조사 - 승희](라이프사이클설문조사)
+  * [[POST] 개인정보 설문조사 - 승희](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC_%EC%8A%B9%ED%9D%AC)
+  * [[POST] 라이프사이클 설문조사 - 승희](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%EB%9D%BC%EC%9D%B4%ED%94%84%EC%82%AC%EC%9D%B4%ED%81%B4-%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC_%EC%8A%B9%ED%9D%AC)
 
 * 홈
   * [[GET]성분 그래프 정보 가져오기 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%84%B1%EB%B6%84-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0---%EC%9E%AC%ED%98%84)
