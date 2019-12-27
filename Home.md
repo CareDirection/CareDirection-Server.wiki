@@ -35,7 +35,7 @@ BASE URL : localhost:3000
   * [현재 복용제품 정보수정](현재복용제품정보수정)
   * [현재 복용제품 삭제](현재복용제품삭제)
   * [특정 복용제품정보 가져오기(팝업)](특정복용제품정보가져오기(팝업))
-  * [[DELETE] 특정 복용 제품 복용 취소 - 재현]()
+  * [[DELETE] 특정 복용 제품 복용 취소 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BDELETE%5D-%ED%8A%B9%EC%A0%95-%EB%B3%B5%EC%9A%A9-%EC%A0%9C%ED%92%88-%EB%B3%B5%EC%9A%A9-%EC%B7%A8%EC%86%8C---%EC%9E%AC%ED%98%84)
   * [[POST]특정 복용제품 복용등록 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D%ED%8A%B9%EC%A0%95-%EB%B3%B5%EC%9A%A9-%EC%A0%9C%ED%92%88-%EB%B3%B5%EC%9A%A9-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0---%EC%9E%AC%ED%98%84)
 
 * 상품
