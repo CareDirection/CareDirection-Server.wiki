@@ -13,8 +13,6 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 ```
 
 ### 요청 바디
-- 여자일 때 childuser_gender = 0  
-- 남자일 때 childuser_gender = 1
 ```json
 {
     "childuser_name": "엄마",
@@ -22,6 +20,13 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
     "childuser_birth": "1996"
 }
 ```
+#### 요청 바디 값 설명
+| key | 설명   | 타입 | 비고 |
+| ------ | ------ | ------ | --------- |
+| childuser_name |  child user 이름  | String |     |
+| childuser_gender |  child user 성별  | INT | 여자일 때 0, 남자일 때 1|
+| childuser_birth |  child user 생년  | String |     |
+
 
 ### 응답 바디
 
@@ -32,10 +37,15 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
     "status": 201,
     "message": "child 사용자 추가 성공",
     "data": {
-        "childuser_idx": "14"
+        "childuser_idx": 14
     }
 }
 ```
+#### 응답 값 설명
+| key | 설명   | 타입 | 비고 |
+| ------ | ------ | ------ | --------- |
+| childuser_idx |  추가한 child user의 idx 값  | INT |     |
+
 #### child 사용자 추가 실패 - 유효하지 않은 token일 경우
 
 ```json
