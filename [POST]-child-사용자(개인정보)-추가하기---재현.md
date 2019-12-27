@@ -27,14 +27,12 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 #### child 사용자 추가 성공
 
-- 재발급 된 token 발행 (클라에서 token 교체)
-
 ```json
 {
     "status": 201,
     "message": "child 사용자 추가 성공",
     "data": {
-        "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJEb0lUU09QVCIsInVzZXJfaWR4IjoxfQ.5lCvAqnzYP4-2pFx1KTgLVOxYzBQ6ygZvkx5jKCFM08"
+        "childuser_idx": "14"
     }
 }
 ```
