@@ -31,7 +31,7 @@ NONE
 ```json
 {
     "status": 200,
-    "message": "",
+    "message": "특정성분정보 가져오기 성공",
     "data": {
         "": ""
     }
@@ -44,7 +44,7 @@ NONE
 ```json
 {
     "status": 400,
-    "message": "",
+    "message": "입력값에 Null Value",
     "data": null
 }
 ```
@@ -54,7 +54,6 @@ NONE
 {
     "status": 500,
     "message": "서버 내부 에러",
-    "data": null
 }
 ```
 ------
