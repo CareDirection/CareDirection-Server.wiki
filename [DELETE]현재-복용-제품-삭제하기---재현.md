@@ -12,6 +12,12 @@
 token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
 ```
 
+### 요청 쿼리
+
+| key | 설명   | 타입 | 비고 |
+| ------ | ------ | ------ | --------- |
+| product_idx  |   product의 인덱스    | Int |  NOT-NULL   |
+
 ### 응답 바디
 
 #### 현재 복용 제품 삭제 성공
