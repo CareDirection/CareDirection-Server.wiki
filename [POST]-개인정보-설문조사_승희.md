@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| POST   | /users/servey/info | child user 추가    |
+| POST   | /users/servey/info | user 개인정보 설문조사 등록 |
 
 ### 요청 헤더
 
