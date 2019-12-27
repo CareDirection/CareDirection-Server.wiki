@@ -15,9 +15,7 @@
 ### 요청 바디
 ```json
 {
-    "childuser_name": "엄마",
-    "childuser_gender": "0",
-    "childuser_birth": "1996"
+    "
 }
 ```
 
