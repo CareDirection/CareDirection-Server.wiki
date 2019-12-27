@@ -13,8 +13,8 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 ```
 
 ### 요청 바디
-여자일 때 childuser_gender = 0  
-남자일 때 childuser_gender = 1
+- 여자일 때 childuser_gender = 0  
+- 남자일 때 childuser_gender = 1
 ```json
 {
     "childuser_name": "엄마",
@@ -27,7 +27,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 #### child 사용자 추가 성공
 
-재발급 된 token 발행 (클라에서 token 교체)
+- 재발급 된 token 발행 (클라에서 token 교체)
 
 ```json
 {
