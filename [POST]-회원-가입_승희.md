@@ -12,12 +12,18 @@
 NONE
 ```
 
+#### 요청 값 설명
+| key | 설명   | 타입 | 비고 |
+| ------ | ------ | ------ | --------- |
+| user_email | user의 아이디 값  | String |     |
+| user_pw | user의 비밀번호 값  | String |     |
+
 ### 요청 바디
 
 ```json
 {
-    "id" : "0603yang",
-    "password" : "1234"
+    "user_email" : "0603yang",
+    "user_pw" : "1234"
 }
 ```
 
