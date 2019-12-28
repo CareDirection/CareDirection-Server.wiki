@@ -4,7 +4,9 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   |  /search/?query| 성분, 기능 성분 검색    |
+| GET   |  /search/?query=오메가3&filter=제품| 성분, 기능 성분 검색    |
+| GET   |  /search/?query=오메가3&filter=성분&limit=2| limit을 주면 해당 갯수의 데이터만 return, 없으면 전체리스트 return    |
+
 
 ### 요청 쿼리
 
@@ -60,20 +62,6 @@
     "status": 200,
     "message": "성분 검색 성공",
     "data" : {
-      "tab_list" : [
-          {
-          "tab_name": "오메가3"
-          },
-          {
-          "tab_name": "종합비타민"
-          },
-          {
-          "tab_name": "홍삼"
-          },
-          {
-          "tab_name": "로얄젤리"
-          }
-      ],
       "search_data" : [
           {
             "image_key": "http://asdfasdfasdf.com",
