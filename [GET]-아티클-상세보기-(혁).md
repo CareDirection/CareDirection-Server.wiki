@@ -29,8 +29,8 @@ Content-Type: application/json
 | key             | 설명             | 타입        | 비고 |
 | --------------- | ---------------- | ----------- | ---- |
 | image_location  | 이미지 Url       | String      |      |
-| article_title   | 아티클 제목      |             |      |
-| article_content | 아티클 내용      |             |      |
+| article_title   | 아티클 제목      |    String   |      |
+| article_content | 아티클 내용      |   String    |      |
 | sub_contents    | 아티클 하위 내용 | SubContents |      |
 
 * SubContents
