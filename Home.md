@@ -55,7 +55,6 @@ BASE URL : localhost:3000
   * [[GET] 특정성분정보 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%ED%8A%B9%EC%A0%95%EC%84%B1%EB%B6%84%EC%A0%95%EB%B3%B4-_%EB%8B%A4%EC%9D%80)
 
 * 성분학습-효능리스트
-  * [[POST] 효능 추가 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-효능-추가-(혁))
   * [[GET] 효능 리스트 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-효능-리스트-(혁))
   * [[GET] 효능 별 추천 성분 탭 리스트 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-효능-별-추천-성분-탭-리스트-(혁))
 
@@ -66,3 +65,6 @@ BASE URL : localhost:3000
 * 기타
   * [람다](람다)
 
+* Admin
+  * [[POST] 효능 추가 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-효능-추가-(혁))
+  * [[POST] 성분 추가 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-성분-추가-(혁))
