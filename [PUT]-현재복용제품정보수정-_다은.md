@@ -15,11 +15,11 @@
 | key | 설명   | 타입 | 비고 |
 | ------ | ------ | ------ | --------- |
 | dose_daily_quantity |  1일 예상 복용량  | String |  NON-NULL   |
-| dose_start_date |  복용 시작일  | DATETIME |  NON-NULL   |
+| dose_start_date |  복용 시작일  | String |  형식은 "yyyyMMdd", NON-NULL   |
 
 
 #### 현재복용제품정보수정  성공
-
+- 시작예정일 String 값, 형식은 "yyyyMMdd"
 ```json
 {
     "status": 200,
