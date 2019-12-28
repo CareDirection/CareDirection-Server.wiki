@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | -------- |
-| GET   |  /product/{product_idx}/info | 제품디테일 정보 전달  |
+| GET   |  /products/{product_idx}/info | 제품디테일 정보 전달  |
 
 ### 요청 헤더
 
