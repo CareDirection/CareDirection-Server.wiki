@@ -29,7 +29,7 @@ BASE URL : localhost:3000
 
 * 복용관리
   * [상품 검색 - 복용제품 추가](상품검색-복용제품추가)
-  * [현재 복용제품 리스트](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-현재-복용-제품-리스트-(혁))
+  * [[GET] 현재 복용제품 리스트 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-현재-복용-제품-리스트-(혁))
   * [[GET] 복용제품 등록 위한 정보 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EB%B3%B5%EC%9A%A9%EC%A0%9C%ED%92%88%EB%93%B1%EB%A1%9D%EC%9C%84%ED%95%9C%EC%A0%95%EB%B3%B4-_%EB%8B%A4%EC%9D%80)
   * [[POST] 현재 복용제품 추가 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%ED%98%84%EC%9E%AC%EB%B3%B5%EC%9A%A9%EC%A0%9C%ED%92%88%EC%B6%94%EA%B0%80-_%EB%8B%A4%EC%9D%80)
   * [[PUT] 현재 복용제품 정보수정 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPUT%5D-%ED%98%84%EC%9E%AC%EB%B3%B5%EC%9A%A9%EC%A0%9C%ED%92%88%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-_%EB%8B%A4%EC%9D%80)
