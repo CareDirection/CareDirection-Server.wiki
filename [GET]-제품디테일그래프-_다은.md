@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   |  /product/{product_idx}/graph | 제품디테일그래프   |
+| GET   |  /products/{product_idx}/graph | 제품디테일그래프   |
 
 
 
