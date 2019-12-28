@@ -15,7 +15,7 @@
 | key | 설명   | 타입 | 비고 |
 | ------ | ------ | ------ | --------- |
 | dose_daily_quantity |  1일 예상 복용량  | String |  NON-NULL   |
-| dose_start_date |  복용 시작일  | String |  "yyyy.MM.dd", NON-NULL   |
+| dose_start_date |  복용 시작일  | String |  "yyyy-MM-dd", NON-NULL   |
 
 
 #### 현재복용제품정보수정  성공
