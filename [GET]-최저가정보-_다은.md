@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   |  /product/{product_idx}/lowprice | 최저가정보   |
+| GET   |  /products/{product_idx}/lowprice | 최저가정보   |
 
 ### 요청 쿼리
 | key | 설명   | 타입 | 비고 |
