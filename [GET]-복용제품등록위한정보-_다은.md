@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   |   /product/{product_idx}/dose |  복용제품등록위한정보    |
+| GET   |   /products/{product_idx}/dose |  복용제품등록위한정보    |
 
 
 ### 요청 쿼리
