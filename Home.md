@@ -60,7 +60,7 @@ BASE URL : localhost:3000
   * [효능의 추천 성분 별 상세정보](효능의추천성분별상세정보)
 
 * 성분학습-아티클리스트
-  * [아티클 리스트](성분학습-아티클리스트)
+  * [아티클 리스트](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-아티클-리스트---혁)
   * [아티클 상세보기](아티클디테일)
 
 * 기타
