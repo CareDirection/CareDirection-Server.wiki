@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| POST   | /product/{product_idx}/dose | 현재 복용제품 신규 등록하기   |
+| POST   | /products/{product_idx}/dose | 현재 복용제품 신규 등록하기   |
 
 ### 요청 쿼리
 
