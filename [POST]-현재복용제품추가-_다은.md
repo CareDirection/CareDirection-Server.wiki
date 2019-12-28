@@ -13,7 +13,7 @@
 | product_idx  |   복용제품으로 등록하려는 제품 idx    | Int |  NOT-NULL   |
 
 ### 요청 바디
-- 시작예정일 String 값, 형식은 "yyyyMMdd"
+- 시작예정일 String 값, 형식은 "yyyy.MM.dd"
 ```json
 {
     "dose_daily_quantity" : "20",
