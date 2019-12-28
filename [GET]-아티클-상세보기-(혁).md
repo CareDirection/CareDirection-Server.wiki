@@ -46,26 +46,24 @@ Content-Type: application/json
 ```json
 { 
     "status":200,
-    "message":"아티클 상세 데이터 가져오기 성공",
-    "data":[ 
-        { 
-            "image_location":"imageUrl",
-            "article_title":"title",
-            "article_content":"content",
-            "sub_contents":[ 
-                { 
-                    "image_location":"imageUrl",
-                    "sub_article_title":"sub_title",
-                    "sub_article_content":"sub_content"
-                },
-                { 
-                    "image_location":"imageUrl",
-                    "sub_article_title":"sub_title",
-                    "sub_article_content":"sub_content"
-                }
-            ]
-        }
-    ]
+    "message":"아티클 리스트 가져오기 성공",
+    "data":{ 
+        "image_location":"imageUrl",
+        "article_title":"title",
+        "article_content":"content",
+        "sub_contents":[ 
+            { 
+                "sub_article_title":"sub_title",
+                "sub_article_content":"sub_content",
+                "image_location":"imageUrl"
+            },
+            { 
+                "sub_article_title":"sub_title",
+                "sub_article_content":"sub_content",
+                "image_location":"imageUrl"
+            }
+        ]
+    }
 }
 ```
 
