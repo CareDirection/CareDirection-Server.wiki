@@ -45,7 +45,7 @@ token: user-token
 ```json
 { 
     "status":200,
-    "message":"아티클 리스트 가져오기 성공",
+    "message":"현재 복용 제품 리스트 가져오기 성공",
     "data":[ 
         { 
             "image_location":"imageUrl",
