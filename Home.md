@@ -46,7 +46,7 @@ BASE URL : localhost:3000
 
 * 상품-디테일
   * [[GET] 제품 디테일 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%A0%9C%ED%92%88%EB%94%94%ED%85%8C%EC%9D%BC-_%EB%8B%A4%EC%9D%80)
-  * [제품 디테일 그래프](제품디테일그래프)
+  * [[GET] 제품 디테일 그래프](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%A0%9C%ED%92%88%EB%94%94%ED%85%8C%EC%9D%BC%EA%B7%B8%EB%9E%98%ED%94%84-_%EB%8B%A4%EC%9D%80)
   * [제품 디테일 효능](제품디테일효능)
   * [최저가 정보](최저가정보)
 
