@@ -7,6 +7,12 @@
 | GET   |   /products/{product_idx}/dose |  복용제품등록위한정보    |
 
 
+### 요청 헤더
+
+```json
+token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+```
+
 ### 요청 쿼리
 
 | key | 설명   | 타입 | 비고 |
@@ -45,6 +51,15 @@
     "data": null
 }
 ```
+* 유효하지 않은 token일 경우
+
+```json
+{
+    "status": 403,
+    "message": "유효하지 않은 token 입니다."
+}
+```
+
 * INTERNAL SERVER ERROR
 
 ```json
