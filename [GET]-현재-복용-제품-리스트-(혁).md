@@ -21,7 +21,7 @@ token: user-token
 
 | key  | 설명 | 타입   | 비고                         |
 | ---- | ---- | ------ | ---------------------------- |
-| date | 날짜 | String | NON-NULL / format : yyyyMMdd |
+| date | 날짜 | String | NON-NULL / format : yyyy-MM-dd |
 
 
 
