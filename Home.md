@@ -39,7 +39,7 @@ BASE URL : localhost:3000
   * [[POST] 특정 복용제품 복용등록 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D%ED%8A%B9%EC%A0%95-%EB%B3%B5%EC%9A%A9-%EC%A0%9C%ED%92%88-%EB%B3%B5%EC%9A%A9-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0---%EC%9E%AC%ED%98%84)
 
 * 상품
-  * [상품 탭 리스트](상품탭리스트)
+  * [[GET]상품 탭 리스트(사용자 맞춤) - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%83%81%ED%92%88-%ED%83%AD-%EB%A6%AC%EC%8A%A4%ED%8A%B8(%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%9E%EC%B6%A4)---%EC%9E%AC%ED%98%84)
   * [[GET]성분,기능성분 검색 -> 제품,성분 검색 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%A0%9C%ED%92%88,%EC%84%B1%EB%B6%84-%EA%B2%80%EC%83%89---%EC%9E%AC%ED%98%84)
   * [특정 성분 케디의 기준 목록](https://github.com/CareDirection/CareDirection-Server/wiki/특정-성분-케디의-기준-목록)
   * [제품의 기준 필터 제공](제품의기준필터제공)
