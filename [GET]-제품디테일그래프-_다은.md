@@ -6,11 +6,15 @@
 | ------ | ------ | --------- |
 | GET   |  /products/{product_idx}/graph | 제품디테일그래프   |
 
+### 요청 헤더
+
+```json
+token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+```
 
 
 #### 제품디테일그래프  성공
 
-**진오랑 데이터 다시한번 얘기해보기**
 ```json
 {
     "status": 200,
@@ -35,8 +39,17 @@
 ```
 
 #### 성분 그래프 정보 가져오기 실패 
+* 유효하지 않은 token일 경우
 
-#### INTERNAL SERVER ERROR
+```json
+{
+    "status": 403,
+    "message": "유효하지 않은 token 입니다."
+}
+```
+
+
+* INTERNAL SERVER ERROR
 
 ```json
 {
