@@ -48,7 +48,7 @@ BASE URL : localhost:3000
   * [[GET] 제품 디테일 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%A0%9C%ED%92%88%EB%94%94%ED%85%8C%EC%9D%BC-_%EB%8B%A4%EC%9D%80)
   * [[GET] 제품 디테일 그래프 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%A0%9C%ED%92%88%EB%94%94%ED%85%8C%EC%9D%BC%EA%B7%B8%EB%9E%98%ED%94%84-_%EB%8B%A4%EC%9D%80)
   * [[GET] 제품 디테일 효능 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%A0%9C%ED%92%88%EB%94%94%ED%85%8C%EC%9D%BC%ED%9A%A8%EB%8A%A5-_%EB%8B%A4%EC%9D%80)
-  * [[GET] 최저가 정보 - 다은](최저가정보)
+  * [[GET] 최저가 정보 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%B5%9C%EC%A0%80%EA%B0%80%EC%A0%95%EB%B3%B4-_%EB%8B%A4%EC%9D%80)
 
 * 성분학습-성분리스트
   * [[GET] 성분학습 - 성분리스트 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%84%B1%EB%B6%84%ED%95%99%EC%8A%B5-%EC%84%B1%EB%B6%84%EB%A6%AC%EC%8A%A4%ED%8A%B8--_%EB%8B%A4%EC%9D%80)
