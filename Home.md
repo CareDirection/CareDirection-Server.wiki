@@ -41,7 +41,7 @@ BASE URL : localhost:3000
 * 상품
   * [[GET]상품 탭 리스트(사용자 맞춤) - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%83%81%ED%92%88-%ED%83%AD-%EB%A6%AC%EC%8A%A4%ED%8A%B8(%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%9E%EC%B6%A4)---%EC%9E%AC%ED%98%84)
   * [[GET]성분,기능성분 검색 -> 제품,성분 검색 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%A0%9C%ED%92%88,%EC%84%B1%EB%B6%84-%EA%B2%80%EC%83%89---%EC%9E%AC%ED%98%84)
-  * [특정 성분 케디의 기준 목록](https://github.com/CareDirection/CareDirection-Server/wiki/특정-성분-케디의-기준-목록)
+  * [특정 성분 케디의 기준 목록](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-특정-성분-케디의-기준-목록-(혁))
   * [[GET] 제품의 기준 필터 제공 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-제품의-기준-필터-제공-(혁))
 
 * 상품-디테일
