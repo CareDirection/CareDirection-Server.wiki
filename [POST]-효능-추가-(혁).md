@@ -36,7 +36,7 @@ Content-Type: application/json
 
 ```json
 {
-    "status": 200,
+    "status": 201,
     "message": "efficacy insert success",
     "data": null
 }
