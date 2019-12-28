@@ -61,7 +61,7 @@ BASE URL : localhost:3000
 
 * 성분학습-아티클리스트
   * [[GET] 아티클 리스트 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-아티클-리스트---혁)
-  * [아티클 상세보기](아티클디테일)
+  * [[GET] 아티클 상세보기 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-아티클-상세보기-(혁))
 
 * 기타
   * [람다](람다)
