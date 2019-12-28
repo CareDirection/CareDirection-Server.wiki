@@ -68,3 +68,4 @@ BASE URL : localhost:3000
 * Admin
   * [[POST] 효능 추가 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-효능-추가-(혁))
   * [[POST] 성분 추가 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-성분-추가-(혁))
+  * [[POST] 아티클 추가 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-아티클-추가-(혁))
