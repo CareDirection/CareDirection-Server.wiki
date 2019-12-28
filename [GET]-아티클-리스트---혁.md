@@ -22,7 +22,6 @@ Content-Type: application/json
 | --------------- | ---------------- | ------ | ---- |
 | article_idx     | 아티클 인덱스    | Int    |      |
 | article_title   | 아티클 제목      | String |      |
-| article_content | 아티클 짧은 내용 | String |      |
 | image_location   | 이미지 url      | String |      |
 
 #### 성공
@@ -35,13 +34,11 @@ Content-Type: application/json
         { 
             "article_idx":0,
             "article_title":"title",
-            "article_content":"content",
             "image_location":"imageUrl"
         },
         { 
             "article_idx":1,
             "article_title":"title",
-            "article_content":"content",
             "image_location":"imageUrl"
         }
     ]
