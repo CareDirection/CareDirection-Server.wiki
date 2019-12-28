@@ -13,12 +13,10 @@
 | product_idx  |   복용제품으로 등록하려는 제품 idx    | Int |  NOT-NULL   |
 
 ### 요청 바디
-- 알람시간 24시간 기준(ex. 17시)
 ```json
 {
     "dose_daily_quantity" : "20",
     "dose_start_date" : "20191228",
-    "dose_alarm" : "17"
 }
 ```
 
