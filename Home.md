@@ -57,7 +57,6 @@ BASE URL : localhost:3000
 * 성분학습-효능리스트
   * [[GET] 효능 리스트 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-효능-리스트-(혁))
   * [효능 별 추천 성분 탭 리스트](효능별추천성분탭리스트)
-  * [효능의 추천 성분 별 상세정보](효능의추천성분별상세정보)
 
 * 성분학습-아티클리스트
   * [[GET] 아티클 리스트 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-아티클-리스트---혁)
