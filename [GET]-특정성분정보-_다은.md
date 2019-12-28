@@ -9,7 +9,7 @@
 ### 요청 헤더
 
 ```json
-NONE
+token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
 ```
 
 ### 요청 쿼리
@@ -39,6 +39,14 @@ NONE
 }
 ```
 #### 실패
+* 유효하지 않은 token일 경우
+
+```json
+{
+    "status": 403,
+    "message": "유효하지 않은 token 입니다."
+}
+```
 
 * 입력값에 Null Value
 
