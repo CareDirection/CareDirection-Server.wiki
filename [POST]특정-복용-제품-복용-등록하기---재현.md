@@ -27,7 +27,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 ```json
 {
-    "status": 403,
+    "status": 401,
     "message": "유효하지 않은 token 입니다."
 }
 ```
