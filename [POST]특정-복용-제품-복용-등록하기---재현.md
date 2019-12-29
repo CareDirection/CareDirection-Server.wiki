@@ -32,12 +32,12 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 }
 ```
 
-#### 복용 제품 복용 등록 실패 - 잘못된 product_idx일 경우
+#### 복용 제품 복용 등록 실패 - validation error
 
 ```json
 {
     "status": 403,
-    "message": "잘못된 product_idx 입니다."
+    "message": "필요한 값이 없습니다."
 }
 ```
 
