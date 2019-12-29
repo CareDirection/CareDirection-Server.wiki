@@ -19,21 +19,20 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 {
     "status": 200,
     "message": "유저 관리 리스트 가져오기 성공",
-    "data" : {
-      "parent": {
-        "user_name": "이재현"
-      },
-      "child": [
+    "data": {
+        "parent": {
+            "user_name": "하이"
+        },
+        "child": [
             {
-            "childuser_name": "동생",
-            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
-
+                "chiduser_name": "엄마",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGlsZHVzZXJfaWR4IjoxLCJpYXQiOjE1Nzc2NTQwNjQsImV4cCI6ODc5Nzc2NTQwNjQsImlzcyI6ImNhcmUtZGlyZWN0aW9uIn0.z-e6y0aVEdz-N6uVCHUfLSlE-iWIj5RLL5IQywHTL-8"
             },
             {
-            "childuser_name": "엄마",
-            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+                "chiduser_name": "아빠",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGlsZHVzZXJfaWR4IjoxLCJpYXQiOjE1Nzc2NTQwNjQsImV4cCI6ODc5Nzc2NTQwNjQsImlzcyI6ImNhcmUtZGlyZWN0aW9uIn0.z-e6y0aVEdz-N6uVCHUfLSlE-iWIj5RLL5IQywHTL-8"
             }
-      ]
+        ]
     }
 }
 ```
