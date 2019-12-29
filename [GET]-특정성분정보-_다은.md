@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   |   /learning/nutrients/{nutrient_idx} |  6가지 성분 중 하나 클릭하면 성분에 대한 이미지와 코멘트   |
+| GET   |   nutrient/{nutrient_idx} |  6가지 성분 중 하나 클릭하면 성분에 대한 이미지와 코멘트   |
 
 ### 요청 헤더
 
@@ -43,8 +43,8 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 ```json
 {
-    "status": 403,
-    "message": "유효하지 않은 token 입니다."
+    “status”: 401,
+    “message”: “유효하지 않은 token 입니다.”
 }
 ```
 
