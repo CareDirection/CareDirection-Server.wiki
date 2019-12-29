@@ -23,7 +23,7 @@ Content-Type: application/json
 | nutrient_idx              | 성분 인덱스           | Int    |      |
 | nutrient_name             | 성분 이름             | String |      |
 | nutrient_efficacy_comment | 효능에 따른 성분 설명 | String |      |
-| image_location            | 이미지 Url            | String |      |
+| image_location            | 이미지 Url            | String |  NULLABLE    |
 
 #### 성공
 
