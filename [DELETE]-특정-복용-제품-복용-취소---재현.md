@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| DELETE   | /user/dose/product/{product_idx} | 복용 취소하기    |
+| DELETE   | /product/{product_idx}/dose/check| 복용 취소하기    |
 
 ### 요청 헤더
 
