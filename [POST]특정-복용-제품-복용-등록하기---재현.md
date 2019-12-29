@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| POST   | /user/product/{product_idx}/dose | 복용 등록하기    |
+| POST   | /product/{product_idx}/dose | 복용 등록하기    |
 
 ### 요청 헤더
 
