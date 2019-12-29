@@ -28,7 +28,7 @@ Content-Type: application/json
 ```json
 { 
     "status":200,
-    "message":"효능 리스트 가져오기 성공",
+    "message":"효능 리스트 조회 성공",
     "data":[ 
         { 
             "efficacy_idx":0,
