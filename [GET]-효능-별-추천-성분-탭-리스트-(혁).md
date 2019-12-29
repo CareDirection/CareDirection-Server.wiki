@@ -4,7 +4,7 @@
 
 | 메소드 | 경로                | 짧은 설명                |
 | ------ | ------------------- | ------------------------ |
-| GET    | /efficacy/nutrients | 효능 별 추천 성분 정보들 |
+| GET    | /efficacy/{efficacy_idx}/nutrients | 효능 별 추천 성분 정보들 |
 
 
 
