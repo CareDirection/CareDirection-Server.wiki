@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   |  /products/{product_idx}/lowprice | 최저가정보   |
+| GET   |  /product/{product_idx}/lowprice | 최저가정보   |
 
 ### 요청 헤더
 
@@ -33,11 +33,10 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 ```json
 {
-    "status": 403,
-    "message": "유효하지 않은 token 입니다."
+    “status”: 401,
+    “message”: “유효하지 않은 token 입니다.”
 }
 ```
-
 
 * INTERNAL SERVER ERROR
 
