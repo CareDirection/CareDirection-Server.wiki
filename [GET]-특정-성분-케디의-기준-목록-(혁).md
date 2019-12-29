@@ -21,7 +21,6 @@ Content-Type: application/json
 | key         | 설명          | 타입 | 비고     |
 | ----------- | ------------- | ---- | -------- |
 | product_idx  | 제품 인덱스   | Int  | NON-NULL |
-| nutriend_idx | 영양소 인덱스 | Int  | NON-NULL |
 
 
 
