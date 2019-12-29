@@ -21,17 +21,17 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
     "message": "유저 관리 리스트 가져오기 성공",
     "data" : {
       "parent": {
-        "user_idx": 4,
         "user_name": "이재현"
       },
       "child": [
             {
-            "childuser_idx": 5,
-            "childuser_name": "동생"
+            "childuser_name": "동생",
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+
             },
             {
-            "childuser_idx": 6,
-            "childuser_name": "엄마"
+            "childuser_name": "엄마",
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
             }
       ]
     }
@@ -46,7 +46,6 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
     "message": "유저 관리 리스트 가져오기 성공",
     "data" : {
       "parent": {
-        "user_idx": 4,
         "user_name": "이재현"
       }
   }
