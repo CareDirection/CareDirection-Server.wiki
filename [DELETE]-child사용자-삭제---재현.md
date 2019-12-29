@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| DELETE   | /users/child/{childuser_idx} | child user 삭제    |
+| DELETE   | /users/child | child user 삭제    |
 
 ### 요청 헤더
 
