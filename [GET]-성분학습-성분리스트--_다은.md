@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   |  /learning/nutrients | 성분학습_성분학습리스트(6가지)    |
+| GET   |  /nutrients | 성분학습_성분학습리스트(6가지)    |
 
 ### 요청 헤더
 
@@ -38,8 +38,8 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 ```json
 {
-    "status": 403,
-    "message": "유효하지 않은 token 입니다."
+    “status”: 401,
+    “message”: “유효하지 않은 token 입니다.”
 }
 ```
 
