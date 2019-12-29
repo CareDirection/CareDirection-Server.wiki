@@ -40,6 +40,16 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
     "message": "잘못된 product_idx 입니다."
 }
 ```
+
+#### 복용 제품 복용 등록 실패 - 이미 복용 등록을 한 경우
+
+```json
+{
+    "status": 403,
+    "message": "이미 복용 등록되었습니다."
+}
+```
+
 #### 복용 제품 복용 등록 실패 - product_idx를 넘기지 않을 경우
 
 ```json
