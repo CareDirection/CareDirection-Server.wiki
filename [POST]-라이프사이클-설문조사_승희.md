@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| POST   | /users/servey/lifecycle| user 라이프사이클 설문조사 등록 |
+| POST   | /survey/lifecycle| user 라이프사이클 설문조사 등록 |
 
 ### 요청 헤더
 
