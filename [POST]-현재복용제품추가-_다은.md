@@ -17,8 +17,8 @@
 ```json
 {
     "dose_daily_quantity" : 20,
-    "dose_start_date" : "2019-12-28",
-    "dose_alarm" :"17:30"
+    "dose_start_date" : "2019-12-30",
+    "dose_alarm" : "0000-00-00 17:30:00"
 }
 ```
 
