@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   |  /nutrients/function| 기능 성분 가져오기    |
+| GET   |  /nutrient/function| 기능 성분 가져오기    |
 
 ### 요청 헤더
 
