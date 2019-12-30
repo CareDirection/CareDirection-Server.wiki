@@ -14,24 +14,24 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 #### 요청 바디 값 설명
 | key | 설명   | 타입 | 비고 |
 | ------ | ------ | ------ | --------- |
-| user_servey_item_value1 |  첫번 째 질문에 대한 응답  | String |  (다중선택 가능 항목) 여러개 일 경우 구분자 `,` ex) "질병1,질병2,질병3", 없을 경우 "없음"   |
-| user_servey_item_value2 |  두번 째 질문에 대한 응답  | String |  (다중선택 가능 항목) 여러개 일 경우 구분자 `,` ex) "질병1,질병2,질병3", 없을 경우 "없음"   |
-| user_servey_item_value3 |  세번 째 질문에 대한 응답  | Boolean |  YES: 1, NO: 0  |
-| user_servey_item_value4 |  네번 째 질문에 대한 응답  | Boolean |  YES: 1, NO: 0  |
-| user_servey_item_value5 |  다섯 째 질문에 대한 응답  | INT | 첫번째 항목 일 경우 0, 두번째 항목 일 경우 1,...  |
-| user_servey_item_value6 |  여섯 째 질문에 대한 응답  | INT | 첫번째 항목 일 경우 0, 두번째 항목 일 경우 1,...  |
-| user_servey_item_value7 |  일곱 째 질문에 대한 응답  | INT | 첫번째 항목 일 경우 0, 두번째 항목 일 경우 1,...  |
+| user_survey_item_value1 |  첫번 째 질문에 대한 응답  | String |  (다중선택 가능 항목) 여러개 일 경우 구분자 `,` ex) "질병1,질병2,질병3", 없을 경우 "없음"   |
+| user_survey_item_value2 |  두번 째 질문에 대한 응답  | String |  (다중선택 가능 항목) 여러개 일 경우 구분자 `,` ex) "질병1,질병2,질병3", 없을 경우 "없음"   |
+| user_survey_item_value3 |  세번 째 질문에 대한 응답  | Boolean |  YES: 1, NO: 0  |
+| user_survey_item_value4 |  네번 째 질문에 대한 응답  | Boolean |  YES: 1, NO: 0  |
+| user_survey_item_value5 |  다섯 째 질문에 대한 응답  | INT | 첫번째 항목 일 경우 0, 두번째 항목 일 경우 1,...  |
+| user_survey_item_value6 |  여섯 째 질문에 대한 응답  | INT | 첫번째 항목 일 경우 0, 두번째 항목 일 경우 1,...  |
+| user_survey_item_value7 |  일곱 째 질문에 대한 응답  | INT | 첫번째 항목 일 경우 0, 두번째 항목 일 경우 1,...  |
 
 ### 요청 바디
 ```json
 {
-    "user_servey_item_value1": "질병1,질병2,질병3",
-    "user_servey_item_value2": "없음",
-    "user_servey_item_value3": 0,
-    "user_servey_item_value4": 1,
-    "user_servey_item_value5": 2,
-    "user_servey_item_value6": 1,
-    "user_servey_item_value7": 1
+    "user_survey_item_value1": "질병1,질병2,질병3",
+    "user_survey_item_value2": "없음",
+    "user_survey_item_value3": 0,
+    "user_survey_item_value4": 1,
+    "user_survey_item_value5": 2,
+    "user_survey_item_value6": 1,
+    "user_survey_item_value7": 1
 }
 ```
 
