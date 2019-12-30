@@ -16,7 +16,7 @@
 
 ### 응답 바디
 
-#### 제품검색 성공 - 검색 결과 O
+#### 검색 성공 - 검색 결과 O
 
 ```json
 {
@@ -55,47 +55,7 @@
     }
 }
 ```
-#### 성분 검색 성공 - 검색 결과 O
-```json
-{
-    "status": 200,
-    "message": "검색 성공",
-    "data" : {
-      "search_data" : [
-          {
-            "image_key": "http://asdfasdfasdf.com",
-            "product_idx": 13,
-            "product_name": "뉴트리디데이 프리미엄 오메가3",
-            "product_company_name": "케디제약",
-            "product_quantity_count": 30,
-            "product_quantity_price": 16920,
-            "product_daily_price": "(1일 188원)",
-            "product_is_import": 1
-          },
-          {
-            "image_key": "http://asdfasdfasdf.com",
-            "product_idx": 13,
-            "product_name": "뉴트리디데이 프리미엄 오메가3",
-            "product_company_name": "케디제약",
-            "product_quantity_count": 30,
-            "product_quantity_price": 16920,
-            "product_daily_price": "(1일 188원)",
-            "product_is_import": 1
-          },
-          {
-            "image_key": "http://asdfasdfasdf.com",
-            "product_idx": 13,
-            "product_name": "뉴트리디데이 프리미엄 오메가3",
-            "product_company_name": "케디제약",
-            "product_quantity_count": 30,
-            "product_quantity_price": 16920,
-            "product_daily_price": "(1일 188원)",
-            "product_is_import": 1
-          }
-        ]
-    }
-}
-```
+
 #### 제품,성분 검색 성공 - 검색 결과 X
 ```json
 {
