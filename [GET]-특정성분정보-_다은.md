@@ -24,20 +24,22 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 | key | 설명   | 타입 | 비고 |
 | ------ | ------ | ------ | --------- |
 | nutrient_common_comment |  성분 기본 설명  | String |     |
-| nutrient_image |  성분 기본 이미지  | String |     |
+| image_key |  성분 기본 이미지  | String |     |
+
 
 #### 성공
-- nutrient_image value는 url 형태로 제공
+- image_key value는 url 형태로 제공
 ```json
 {
     "status": 200,
     "message": "특정성분정보 가져오기 성공",
     "data": {
         "nutrient_common_comment": "홍삼을 먹으면 힘이나고 개발을 잘하고...",
-        "nutrient_image ": "https://[bucket name].s3-[aws-region].amazonaws.com"
+        "image_key": "https://[bucket name].s3-[aws-region].amazonaws.com"
     }
 }
 ```
+
 #### 실패
 * 유효하지 않은 token일 경우
 
