@@ -34,6 +34,14 @@
 }
 ```
 #### 현재복용제품추가 실패
+* 이미 제품이 등록되어 있을 경우
+```json
+{
+    "status": 403,
+    "message": "duplicated"
+}
+```
+
 * 입력값이 null value 인 경우
 
 ```json
