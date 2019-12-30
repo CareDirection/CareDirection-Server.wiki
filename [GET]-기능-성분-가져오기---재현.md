@@ -20,22 +20,34 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 {
     "status": 200,
     "message": "기능 성분 가져오기 성공",
-    "data" : [
-      {
-        "nutrient_name": "오메가3",
-        "efficacy": [
-          "간 회복",
-          "피로 회복"
-        ]
-      },
-      {
-        "nutrient_name": "홍삼",
-        "efficacy": [
-          "간 회복",
-          "피로 회복",
-          "폐 회복"
-        ]
-      }
+    "data": [
+        {
+            "nutrient": "채은",
+            "efficacy": [
+                {
+                    "efficacy_name": "효능C"
+                }
+            ]
+        },
+        {
+            "nutrient": "다혜",
+            "efficacy": [
+                {
+                    "efficacy_name": "효능C"
+                }
+            ]
+        },
+        {
+            "nutrient": "진오메가",
+            "efficacy": [
+                {
+                    "efficacy_name": "효능B"
+                },
+                {
+                    "efficacy_name": "효능E"
+                }
+            ]
+        }
     ]
 }
 ```
