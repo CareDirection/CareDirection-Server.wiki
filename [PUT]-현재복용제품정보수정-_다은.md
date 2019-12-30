@@ -16,6 +16,8 @@
 | ------ | ------ | ------ | --------- |
 | dose_daily_quantity |  1일 예상 복용량  | String |  NON-NULL   |
 | dose_start_date |  복용 시작일  | String |  "yyyy-MM-dd", NON-NULL   |
+| dose_alarm |  복용예상 시간  | String |  "0000-00-00 hh:mm", NON-NULL   |
+
 
 
 #### 현재복용제품정보수정  성공
@@ -24,8 +26,9 @@
     "status": 200,
     "message": "현재복용제품정보수정  성공",
     "data" : {
-           "dose_daily_quantity" : "20",
-           "dose_start_date" : "20191228"
+           "dose_daily_quantity" : 20,
+           "dose_start_date" : "2019-12-28"
+           "dose_alarm" : "0000-00-00 18:00"
     }
 }
 ```
