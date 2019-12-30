@@ -19,6 +19,15 @@
 | dose_alarm |  복용예상 시간  | String |  "0000-00-00 hh:mm", NON-NULL   |
 
 
+### 요청 바디
+- 시작예정일 String 값, 형식은 "yyyy-MM-dd"
+```json
+{
+    "dose_daily_quantity" : 50,
+    "dose_start_date" : "2019-12-31",
+    "dose_alarm" : "0000-00-00 18:00:00"
+}
+```
 
 #### 현재복용제품정보수정  성공
 ```json
@@ -26,9 +35,9 @@
     "status": 200,
     "message": "현재복용제품정보수정  성공",
     "data" : {
-           "dose_daily_quantity" : 20,
-           "dose_start_date" : "2019-12-28"
-           "dose_alarm" : "0000-00-00 18:00"
+           "dose_daily_quantity" : 50,
+           "dose_start_date" : "2019-12-31",
+           "dose_alarm" : "0000-00-00 18:00:00"
     }
 }
 ```
