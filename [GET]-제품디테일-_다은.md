@@ -51,7 +51,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
         "image_key" : "http://asdfkljasdfk..askdjfkls",
         "product_company_name" : "종근당",
         "product_name" : "트리플 오메가-3",
-        "product_quantity_count" : 30,
+        "MIN(product_quantity_count)" : 30,
         "product_quantity_price" : "16750",
         "product_standard1" : "효능",
         "product_standard2" : "흡수율",
