@@ -18,6 +18,11 @@
 | dose_start_date |  복용 시작일  | String |  "yyyy-MM-dd", NON-NULL   |
 | dose_alarm |  복용예상 시간  | String |  "0000-00-00 hh:mm", NON-NULL   |
 
+### 요청 헤더
+
+```json
+token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+```
 
 ### 요청 바디
 - 시작예정일 String 값, 형식은 "yyyy-MM-dd"
