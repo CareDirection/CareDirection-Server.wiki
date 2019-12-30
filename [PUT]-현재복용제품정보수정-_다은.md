@@ -48,14 +48,15 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 ```
 
 #### 현재복용제품정보수정  실패
-* 수정하려는 제품이 등록되어있지 않았을 경우
+* 유효하지 않은 token일 경우
 
 ```json
 {
-    "status": 400,
-    "message": "현재복용제품정보수정 실패"
+    “status”: 401,
+    “message”: “유효하지 않은 token 입니다.”
 }
 ```
+
 
 #### INTERNAL SERVER ERROR
 
