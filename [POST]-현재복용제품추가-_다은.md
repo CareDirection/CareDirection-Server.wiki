@@ -16,8 +16,9 @@
 - 시작예정일 String 값, 형식은 "yyyy-MM-dd"
 ```json
 {
-    "dose_daily_quantity" : "20",
-    "dose_start_date" : "20191228",
+    "dose_daily_quantity" : 20,
+    "dose_start_date" : "2019-12-28",
+    "dose_alarm" :"17:30"
 }
 ```
 
