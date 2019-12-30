@@ -24,7 +24,28 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 {
     "status": 200,
     "message": "최저가정보 성공",
-    "low_price" : "16750"
+    data: [
+         {
+            "link" : 'https://search.shopping.naver.com/gate.nhn?id=21487093530',
+            "image" : 'https://shopping-phinf.pstatic.net/main_2148709/21487093530.jpg',
+            "lprice" : '16360',
+            "mallName" : '위메프',
+            "dailyPrice" : '545',
+         }
+         {
+            "link" : 'https://search.shopping.naver.com/gate.nhn?id=21487093530',
+            "image" : 'https://shopping-phinf.pstatic.net/main_2148709/21487093530.jpg',
+            "lprice" : '16360',
+            "mallName" : '위메프',
+            "dailyPrice" : '545',
+         }
+         {
+            "link" : 'https://search.shopping.naver.com/gate.nhn?id=21487093530',
+            "image" : 'https://shopping-phinf.pstatic.net/main_2148709/21487093530.jpg',
+            "lprice" : '16360',
+            "mallName" : '위메프',
+            "dailyPrice" : '545',
+         }
 }
 ```
 
