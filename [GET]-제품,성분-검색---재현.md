@@ -21,7 +21,7 @@
 ```json
 {
     "status": 200,
-    "message": "성분 검색 성공",
+    "message": "검색 성공",
     "data" : [
       {
         "image_key": "http://asdfasdfasdf.com",
@@ -60,7 +60,7 @@
 ```json
 {
     "status": 200,
-    "message": "성분 검색 성공",
+    "message": "검색 성공",
     "data" : {
       "search_data" : [
           {
