@@ -17,6 +17,15 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 | ------ | ------ | ------ | --------- |
 | product_idx  |   제품 인덱스    | Int |  NON-NULL   |
 
+### 응답 바디
+
+| key | 설명   | 타입 | 비고 |
+| ------ | ------ | ------ | --------- |
+| link |  최저가 제품 바로가기  | String |  NON-NULL   |
+| image |  이미지 | String |  NON-NULL   |
+| lprice |  최저가격 | String |   NON-NULL  |
+| mallName |  몰 이름 | String |  NON-NULL   |
+| dailyPrice |  1일 가격 | String |   NON-NULL  |
 
 #### 최저가정보 성공 
 
