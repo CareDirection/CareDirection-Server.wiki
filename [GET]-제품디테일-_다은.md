@@ -22,6 +22,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 
 | key | 설명   | 타입 | 비고 |
 | ------ | ------ | ------ | --------- |
+| main_nutrient_name|  제품 메인 성분  | String |  NON-NULL  |
 | image_key |  제품 이미지  | String |  이미지 url 전송, NON-NULL  |
 | product_company_name |   회사명   |  String   |  NON-NULL   |
 | product_name |  제품명  |  String      |  NON-NULL   |
@@ -46,10 +47,11 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
     "status": 200,
     "message": "제품디테일 정보 전달 성공",
     "data": {
+        "main_nutrient_name" : "오메가3"
         "image_key" : "http://asdfkljasdfk..askdjfkls",
         "product_company_name" : "종근당",
         "product_name" : "트리플 오메가-3",
-        "product_quantity_count" : "30",
+        "product_quantity_count" : 30,
         "product_quantity_price" : "16750",
         "product_standard1" : "효능",
         "product_standard2" : "흡수율",
