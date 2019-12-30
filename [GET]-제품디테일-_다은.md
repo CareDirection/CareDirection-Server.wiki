@@ -37,8 +37,6 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 | product_daily_dose  |  섭취방법  | String       |  NON-NULL   |
 | product_detail_name  |  성분정보 이름  | String       |  NON-NULL   |
 | product_detail_value  |  성분정보 값  | String       |  NON-NULL   |
-| product_detail_child_name  |  성분정보 서브이름  | String       |  NON-NULL   |
-| product_detail_child_value  |  성분정보 서브값  | String       |  NON-NULL   |
 | product_additives  |  첨가물  | String       |  NON-NULL   |
 | product_cautions  |  주의사항  | String       |  NON-NULL  |
 
@@ -61,10 +59,8 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
         "product_standard3_value" : "O",
         "product_features_name" : "-알레스카 자연산 대구\n-첨단 분자 종류\n-글루텐,유제품,계란,땅콩 없음",
         "product_daily_dose" : "1일 1회,1회 1정 섭취",
-        "product_detail_name" : "열량"
-        "product_detail_value" : "13kcal"
-        "product_detail_child_name" : "-열량(지방)"
-        "product_detail_child_value" : "11kcal"
+        "product_detail_name" : "열량\n-열량(지방)\n...."
+        "product_detail_value" : "13kcal\n 11kcal\n 10kcal..."
         "product_additives" : "젤라틴(생선/캡슐원료)\n글리세린(식물성/캡슐원료)",
         "product_cautions" : "-절대 권장량을 초과하여 섭취하지 마십시오\n-아래의 경우에 해당할 시에는 의사와.."
     }
