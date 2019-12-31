@@ -11,6 +11,12 @@
 ```json
 token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
 ```
+### 요청 바디
+```json
+{
+     "product_quantity": 30
+}    
+```
 
 ### 요청 쿼리
 | key | 설명   | 타입 | 비고 |
