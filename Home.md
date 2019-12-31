@@ -2,7 +2,7 @@ Welcome to the CareDirection-Server wiki!
 
 **API 명세서**
 
-BASE URL : localhost:3000
+BASE URL : 13.124.134.215:3000
 
 * 회원관리
   * [[POST] 로그인 - 승희](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8_%EC%8A%B9%ED%9D%AC)
