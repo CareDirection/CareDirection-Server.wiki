@@ -48,30 +48,36 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
     "message": "제품 상세 정보 가져오기 성공",
     "data": [
         {
-            "product_quantity_count": 30,
-            "product_quantity_price": 10000
+            "count_price": {
+                "product_quantity_count": 30,
+                "product_quantity_price": 10000
+            }
         },
         {
-            "product_quantity_count": 60,
-            "product_quantity_price": 20000
+            "count_price": {
+                "product_quantity_count": 60,
+                "product_quantity_price": 20000
+            }
         },
         {
-            "main_nutrient_name": "다은",
-            "image_key": "https://care-direction.s3.ap-northeast-2.amazonaws.com/product/origin/HappyFace.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVNA3U6Q4VJ2GYAIX%2F20191231%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Date=20191231T122652Z&X-Amz-Expires=3000&X-Amz-Signature=22414f409ec163080dba654d35b40f80c072af25f8f576a9b237cf57a104e985&X-Amz-SignedHeaders=host",
-            "product_company_name": "d",
-            "product_name": "뉴트리디데이 프리미엄 오메가 3 골드 1100",
-            "product_standard1": "함량",
-            "product_standard2": "흡수율",
-            "product_standard3": "인증마크",
-            "product_standard1_value": "1100mg",
-            "product_standard2_value": "EE",
-            "product_standard3_value": "O",
-            "product_features_name" : "-알레스카 자연산 대구\n-첨단 분자 종류\n-글루텐,유제품,계란,땅콩 없음",
-            "product_daily_dose" : "1일 1회,1회 1정 섭취",
-            "product_detail_name" : "열량\n-열량(지방)\n...."
-            "product_detail_value" : "13kcal\n 11kcal\n 10kcal..."
-            "product_additives" : "젤라틴(생선/캡슐원료)\n글리세린(식물성/캡슐원료)",
-            "product_cautions" : "-절대 권장량을 초과하여 섭취하지 마십시오\n-아래의 경우에 해당할 시에는 의사와.."
+            "common_data": {
+                "main_nutrient_name": "다은",
+                "image_key": "https://care-direction.s3.ap-northeast-2.amazonaws.com/product/origin/HappyFace.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVNA3U6Q4VJ2GYAIX%2F20191231%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Date=20191231T124229Z&X-Amz-Expires=3000&X-Amz-Signature=89fb900f14ed21372d85e2c11acaa7a4452c01952ef202110016aa0f4531c57c&X-Amz-SignedHeaders=host",
+                "product_company_name": "d",
+                "product_name": "뉴트리디데이 프리미엄 오메가 3 골드 1100",
+                "product_standard1": "함량",
+                "product_standard2": "흡수율",
+                "product_standard3": "인증마크",
+                "product_standard1_value": "1100mg",
+                "product_standard2_value": "EE",
+                "product_standard3_value": "O",
+                "product_features_name" : "-알레스카 자연산 대구\n-첨단 분자 종류\n-글루텐,유제품,계란,땅콩 없음",
+                "product_daily_dose" : "1일 1회,1회 1정 섭취",
+                "product_detail_name" : "열량\n-열량(지방)\n...."
+                "product_detail_value" : "13kcal\n 11kcal\n 10kcal..."
+                "product_additives" : "젤라틴(생선/캡슐원료)\n글리세린(식물성/캡슐원료)",
+                "product_cautions" : "-절대 권장량을 초과하여 섭취하지 마십시오\n-아래의 경우에 해당할 시에는 의사와.."
+            }
         }
     ]
 }
