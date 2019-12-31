@@ -19,12 +19,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 {
     "status": 200,
     "message": "성분 그래프 정보 가져오기 성공",
-    "data" : {
-      "standard": {
-        "max_dose": 80,
-        "recommend_dose": 30
-      },
-      "nutrient": [
+    "data" : [
             {
             "nutrient_name": "비타민A",
             "nutrient_": 40
@@ -33,8 +28,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
             "nutrient_name": "비타민D",
             "nutrient_": 70
             }
-      ]
-    }
+    ]
 }
 ```
 
