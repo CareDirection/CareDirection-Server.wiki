@@ -31,7 +31,6 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 | image |  이미지 | String |  NON-NULL   |
 | lprice |  최저가격 | String |   NON-NULL  |
 | mallName |  몰 이름 | String |  NON-NULL   |
-| dailyPrice |  1일 가격 | String |   NON-NULL  |
 
 #### 최저가정보 성공 
 
@@ -45,21 +44,18 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
             "image" : 'https://shopping-phinf.pstatic.net/main_2148709/21487093530.jpg',
             "lprice" : '16360',
             "mallName" : '위메프',
-            "dailyPrice" : '545',
          }
          {
             "link" : 'https://search.shopping.naver.com/gate.nhn?id=21487093530',
             "image" : 'https://shopping-phinf.pstatic.net/main_2148709/21487093530.jpg',
             "lprice" : '16360',
             "mallName" : '위메프',
-            "dailyPrice" : '545',
          }
          {
             "link" : 'https://search.shopping.naver.com/gate.nhn?id=21487093530',
             "image" : 'https://shopping-phinf.pstatic.net/main_2148709/21487093530.jpg',
             "lprice" : '16360',
             "mallName" : '위메프',
-            "dailyPrice" : '545',
          }
 }
 ```
