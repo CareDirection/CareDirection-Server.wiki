@@ -28,14 +28,24 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 ```json
 {
     "status": 200,
-    "message": "제품디테일효능 성공",
-    "data" : 
-      {
-        "efficacy": [
-          "간 회복",
-          "피로 회복"
-        ]
-      }
+    "message": "제품 디테일 효능 성공",
+    "data": [
+        {
+            "efficacy_name": "효능D"
+        },
+        {
+            "efficacy_name": "효능C"
+        },
+        {
+            "efficacy_name": "효능B"
+        },
+        {
+            "efficacy_name": "효능E"
+        },
+        {
+            "efficacy_name": "효능A"
+        }
+    ]
 }
 ```
 
