@@ -11,6 +11,10 @@
 ```json
 token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
 ```
+#### 응답 값 설명
+| key | 설명   | 타입 | 비고 |
+| ------ | ------ | ------ | --------- |
+| data |  효능 이름 리스트  | String |     |
 
 ### 응답 바디
 
@@ -19,8 +23,13 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 ```json
 {
     "status": 200,
-    "message": "기능 성분 가져오기 성공",
-    "data": [0,1,1,1,1,1,1,0,0]
+    "message": "내가 영향 받고있는 효능 리스트 조회 성공",
+    "data": [
+        "효능D",
+        "효능C",
+        "효능B",
+        "효능E"
+    ]
 }
 ```
 
