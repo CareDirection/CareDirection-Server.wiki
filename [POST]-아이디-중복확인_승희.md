@@ -19,7 +19,7 @@ NONE
 
 ```json
 {
-    "user_email" : "0603yang"
+    "user_id" : "0603yang"
 }
 ```
 
