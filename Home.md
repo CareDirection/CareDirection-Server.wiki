@@ -32,7 +32,7 @@ BASE URL : 13.124.134.215:3000
   * [[POST] 현재 복용제품 추가 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%ED%98%84%EC%9E%AC%EB%B3%B5%EC%9A%A9%EC%A0%9C%ED%92%88%EC%B6%94%EA%B0%80-_%EB%8B%A4%EC%9D%80)
   * [[PUT] 현재 복용제품 정보수정 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPUT%5D-%ED%98%84%EC%9E%AC%EB%B3%B5%EC%9A%A9%EC%A0%9C%ED%92%88%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-_%EB%8B%A4%EC%9D%80)
   * [[DELETE] 현재 복용 제품 삭제하기 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BDELETE%5D%ED%98%84%EC%9E%AC-%EB%B3%B5%EC%9A%A9-%EC%A0%9C%ED%92%88-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0---%EC%9E%AC%ED%98%84)
-  * [[GET] 특정 복용제품정보 가져오기(팝업) - 승희](특정복용제품정보가져오기(팝업))
+  * [[GET] 특정 복용제품정보 가져오기(팝업) - 다은](특정복용제품정보가져오기(팝업))
   * [[DELETE] 특정 복용 제품 복용 취소 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BDELETE%5D-%ED%8A%B9%EC%A0%95-%EB%B3%B5%EC%9A%A9-%EC%A0%9C%ED%92%88-%EB%B3%B5%EC%9A%A9-%EC%B7%A8%EC%86%8C---%EC%9E%AC%ED%98%84)
   * [[POST] 특정 복용제품 복용등록 - 재현](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D%ED%8A%B9%EC%A0%95-%EB%B3%B5%EC%9A%A9-%EC%A0%9C%ED%92%88-%EB%B3%B5%EC%9A%A9-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0---%EC%9E%AC%ED%98%84)
 
@@ -49,7 +49,6 @@ BASE URL : 13.124.134.215:3000
   * [[GET] 최저가 정보 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%B5%9C%EC%A0%80%EA%B0%80%EC%A0%95%EB%B3%B4-_%EB%8B%A4%EC%9D%80)
 
 * 성분학습-성분리스트
-  * [[GET] 성분학습 - 성분리스트 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%84%B1%EB%B6%84%ED%95%99%EC%8A%B5-%EC%84%B1%EB%B6%84%EB%A6%AC%EC%8A%A4%ED%8A%B8--_%EB%8B%A4%EC%9D%80)
   * [[GET] 특정성분정보 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%ED%8A%B9%EC%A0%95%EC%84%B1%EB%B6%84%EC%A0%95%EB%B3%B4-_%EB%8B%A4%EC%9D%80)
 
 * 성분학습-효능리스트
