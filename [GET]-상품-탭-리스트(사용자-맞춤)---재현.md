@@ -4,7 +4,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   |  /users/custom/tablist| 상품 탭 리스트   |
+| GET   |  /product/tablist| 상품 탭 리스트   |
 
 
 ### 요청 헤더
