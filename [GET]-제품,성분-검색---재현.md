@@ -4,8 +4,8 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   |  /search/?query=검색어&filter=product| 제품 검색    |
-| GET   |  /search/?query=검색어&filter=nutrient&limit=2| 성분 검색 -> limit을 주면 해당 갯수의 데이터만 return, 없으면 전체리스트 return    |
+| GET   |  /search?query=검색어&filter=product| 제품 검색    |
+| GET   |  /search?query=검색어&filter=nutrient&limit=2| 성분 검색 -> limit을 주면 해당 갯수의 데이터만 return, 없으면 전체리스트 return    |
 
 
 ### 요청 쿼리
