@@ -27,12 +27,12 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
             {
             "nutrient_name": "비타민B",
             "my_change_value_desscription": "상한 섭취량 조정 3000ug -> 2000ug",
-            "my_current_value_percent": 28,
+            "my_current_value_percent": 88,
             "description": "비타민 A와 흡연은 상성이 좋지 않아요! 흡연자가 비타민 A를 지속적으로 복용했을 시 폐암 발생률이 28%까지 는 연구결과도 있답니다. 물론 비타민을 줄이는 것보다는 금연을 하는 것이 우리 몸에는 더 좋겠죠? \n\n치킨,피자,아메리카노,불백,사탕,식빵,아이스크림"
             },
             {
             "nutrient_name": "비타민C",
-            "my_change_value_desscription": nu;;,
+            "my_change_value_desscription": null,
             "my_current_value_percent": 55,
             "description": "안구 건강, 심혈관 질환 예방에 도움을 주는 성분으로 결핍 시 구내염, 노화 등이 발생할 수 있습니다. (상한량이 존재하지 않음) \n\n비타민 A와 흡연은 상성이 좋지 않아요! 흡연자가 비타민 A를 지속적으로 복용했을 시 폐암 발생률이 28%까지 증가했는 연구결과도 있답니다. 물론 비타민을 줄이는 것보다는 금연을 하는 것이 우리 몸에는 더 좋겠죠? \n\n치킨,피자,아메리카노,불백,사탕,식빵,아이스크림"
             }]
