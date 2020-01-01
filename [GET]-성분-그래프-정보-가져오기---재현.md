@@ -22,11 +22,11 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
     "data" : [
             {
             "nutrient_name": "비타민A",
-            "nutrient_": 40
+            "nutrient_percent": 40
             },
             {
             "nutrient_name": "비타민D",
-            "nutrient_": 70
+            "nutrient_petcent": 70
             }
     ]
 }
