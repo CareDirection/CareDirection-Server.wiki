@@ -40,11 +40,12 @@ Application: token
 
 ```json
 {
-    "status": 400,
+    "status": 403,
     "message": "회원 정보 수정 실패",
 }
 ```
 
+## `인증실패/다른 회원 정보 수정 시도` 에러처리 미구현
 #### 인증 실패
 
 ```json
