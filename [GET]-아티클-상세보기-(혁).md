@@ -30,8 +30,8 @@ article_date
 | --------------- | ---------------- | ----------- | ---- |
 | image_key  | 이미지 Url       | String      |      |
 | article_title   | 아티클 제목      |    String   |      |
-| article_content | 아티클 내용      |   String    |      |
-| article_date | 아티클 게시 날짜      |   String    |   2020-01-01   |
+| article_content | 아티클 내용      |   String    |      |  
+| article_date | 아티클 게시 날짜      |   String    |   2020-01-01   |  
 | sub_contents    | 아티클 하위 내용 | SubContents |      |
 
 * SubContents
