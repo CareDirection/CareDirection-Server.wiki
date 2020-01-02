@@ -26,6 +26,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
 | image_key |  제품 이미지  | String |  이미지 url 전송, NON-NULL  |
 | product_company_name |   회사명   |  String   |  NON-NULL   |
 | product_name |  제품명  |  String      |  NON-NULL   |
+| product_package_type |  포장 타입. 정인이 포인지 |  String      |  NON-NULL   |
 | product_quantity_count |  몇 정인지   |  INT   |  NON-NULL   |
 | product_quantity_price  |  가격   | INT    | NON-NULL    |
 | product_standard1  |  성분별 케디기준1  |  String      |  효능,NON-NULL  |
@@ -65,6 +66,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
                 "image_key": "https://care-direction.s3.ap-northeast-2.amazonaws.com/product/origin/HappyFace.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVNA3U6Q4VJ2GYAIX%2F20191231%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Date=20191231T124229Z&X-Amz-Expires=3000&X-Amz-Signature=89fb900f14ed21372d85e2c11acaa7a4452c01952ef202110016aa0f4531c57c&X-Amz-SignedHeaders=host",
                 "product_company_name": "d",
                 "product_name": "뉴트리디데이 프리미엄 오메가 3 골드 1100",
+                "product_package_type": 0,
                 "product_standard1": "함량",
                 "product_standard2": "흡수율",
                 "product_standard3": "인증마크",
