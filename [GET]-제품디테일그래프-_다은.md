@@ -20,20 +20,14 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZS
     "status": 200,
     "message": "제품디테일그래프  성공",
     "data" : {
-      "standard": {
-        "max_dose": 80,
-        "recommend_dose": 30
-      },
-      "nutrient": [
-            {
-            "nutrient_name": "비타민A",
-            "nutrient_": 40
-            },
-            {
-            "nutrient_name": "비타민D",
-            "nutrient_": 70
-            }
-      ]
+        {
+         "nutrient_name": "비타민A",
+         "nutrient_": 40
+         },
+         {
+         "nutrient_name": "비타민D",
+         "nutrient_": 70
+         }
     }
 }
 ```
