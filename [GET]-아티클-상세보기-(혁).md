@@ -24,8 +24,7 @@ Content-Type: application/json
 
 
 
-### 응답 바디
-article_date
+### 응답 바디  
 | key             | 설명             | 타입        | 비고 |
 | --------------- | ---------------- | ----------- | ---- |
 | image_key  | 이미지 Url       | String      |      |
