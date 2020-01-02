@@ -28,7 +28,7 @@ Content-Type: application/json
 
 | key             | 설명             | 타입        | 비고 |
 | --------------- | ---------------- | ----------- | ---- |
-| image_location  | 이미지 Url       | String      |      |
+| image_key  | 이미지 Url       | String      |      |
 | article_title   | 아티클 제목      |    String   |      |
 | article_content | 아티클 내용      |   String    |      |
 | sub_contents    | 아티클 하위 내용 | SubContents |      |
@@ -37,7 +37,7 @@ Content-Type: application/json
 
 | key                 | 설명           | 타입   | 비고 |
 | ------------------- | -------------- | ------ | ---- |
-| image_location      | 이미지 Url     | String |      |
+| image_key      | 이미지 Url     | String |      |
 | sub_article_title   | 하위 내용 제목 | String |      |
 | sub_article_content | 하위 내용      | String |      |
 
@@ -48,19 +48,19 @@ Content-Type: application/json
     "status":200,
     "message":"아티클 리스트 가져오기 성공",
     "data":{ 
-        "image_location":"imageUrl",
+        "image_key":"http://www.asdfjlksdajf.com",
         "article_title":"title",
         "article_content":"content",
         "sub_contents":[ 
             { 
                 "sub_article_title":"sub_title",
                 "sub_article_content":"sub_content",
-                "image_location":"imageUrl"
+                "image_key":"http://www.asdfjlksdajf.com"
             },
             { 
                 "sub_article_title":"sub_title",
                 "sub_article_content":"sub_content",
-                "image_location":"imageUrl"
+                "image_key":"http://www.asdfjlksdajf.com"
             }
         ]
     }
