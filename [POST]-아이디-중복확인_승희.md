@@ -29,7 +29,7 @@ NONE
 
 ```json
 {
-    "status": 200,
+    "status": 201,
     "message": "사용 가능한 ID 입니다."
 }
 ```
