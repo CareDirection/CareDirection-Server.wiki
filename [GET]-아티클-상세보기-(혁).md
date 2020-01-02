@@ -51,6 +51,7 @@ Content-Type: application/json
         "image_key":"http://www.asdfjlksdajf.com",
         "article_title":"title",
         "article_content":"content",
+        "article_date":"2020.02.02"
         "sub_contents":[ 
             { 
                 "sub_article_title":"sub_title",
