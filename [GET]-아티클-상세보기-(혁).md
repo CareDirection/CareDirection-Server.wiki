@@ -48,7 +48,7 @@ Content-Type: application/json
     "status": 200,
     "message": "아티클 리스트 가져오기 성공",
     "data": {
-        "main": {
+        "main_contents": {
             "image_key": "http://www.asdfasdf.product/origin/HappyFace.jpeg",
             "article_title": "test",
             "article_content": "test",
