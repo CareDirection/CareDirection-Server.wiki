@@ -6,11 +6,6 @@
 | ------ | ------ | --------- |
 | GET   |  /product/{product_idx}/lowprice | 최저가정보   |
 
-### 요청 헤더
-
-```json
-token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
-```
 ### 요청 바디
 ```json
 {
