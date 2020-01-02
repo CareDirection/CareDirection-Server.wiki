@@ -44,24 +44,26 @@ Content-Type: application/json
 #### 성공
 
 ```json
-{ 
-    "status":200,
-    "message":"아티클 리스트 가져오기 성공",
-    "data":{ 
-        "image_key":"http://www.asdfjlksdajf.com",
-        "article_title":"title",
-        "article_content":"content",
-        "article_date":"2020.02.02"
-        "sub_contents":[ 
-            { 
-                "sub_article_title":"sub_title",
-                "sub_article_content":"sub_content",
-                "image_key":"http://www.asdfjlksdajf.com"
+{
+    "status": 200,
+    "message": "아티클 리스트 가져오기 성공",
+    "data": {
+        "main": {
+            "image_key": "http://www.asdfasdf.product/origin/HappyFace.jpeg",
+            "article_title": "test",
+            "article_content": "test",
+            "article_date": "2020-01-01T16:24:01.000Z"
+        },
+        "sub_contents": [
+            {
+                "image_key": "http://www.asdfasdf.article/sub/origin/1BxWIAZ9y.1577929283218.png",
+                "sub_article_title": "test1",
+                "sub_article_content": "test1"
             },
-            { 
-                "sub_article_title":"sub_title",
-                "sub_article_content":"sub_content",
-                "image_key":"http://www.asdfjlksdajf.com"
+            {
+                "image_key": "http://www.asdfasdf.article/sub/origin/JNCiVlKlJ.1577929378489.png",
+                "sub_article_title": "test2",
+                "sub_article_content": "test2"
             }
         ]
     }
