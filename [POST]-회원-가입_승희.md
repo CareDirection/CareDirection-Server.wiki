@@ -54,14 +54,6 @@ NONE
 }
 ```
 
-#### DB 에러
-
-```json
-{
-    "status": 600,
-    "message": "데이터베이스 에러"
-}
-```
 #### INTERNAL SERVER ERROR
 
 ```json
