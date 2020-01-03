@@ -5,7 +5,7 @@ Welcome to the CareDirection-Server wiki!
 BASE URL : 13.124.134.215:3000
 
 * 회원관리
-  * [ ] [[POST] 로그인 - 승희](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8_%EC%8A%B9%ED%9D%AC)
+  * [[POST] 로그인 - 승희](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8_%EC%8A%B9%ED%9D%AC)
   * [[POST] 회원 가입 - 승희](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85_%EC%8A%B9%ED%9D%AC)
   * [[POST] 아이디 중복확인 - 승희](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%EC%95%84%EC%9D%B4%EB%94%94-%EC%A4%91%EB%B3%B5%ED%99%95%EC%9D%B8_%EC%8A%B9%ED%9D%AC)
   * [[PUT] 닉네임 수정 - 승희](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPUT%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%88%98%EC%A0%95_%EC%8A%B9%ED%9D%AC)
