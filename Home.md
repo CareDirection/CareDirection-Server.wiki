@@ -26,7 +26,7 @@ BASE URL : 13.124.134.215:3000
   * [[GET] 기능 전체 리스트(기능상세) - 승희](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EC%98%81%ED%96%A5%EB%B0%9B%EB%8A%94-%ED%9A%A8%EB%8A%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
 
 * 복용관리
-  * [[GET] 복용제품 추가를 위한 상품 검색 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-상품-검색---복용제품-추가-(혁))
+  * [[GET] 복용제품 추가를 위한 상품 검색 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-복용제품-추가를-위한-상품-검색-(혁))
   * [[GET] 현재 복용제품 리스트 - 혁](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-복용제품-추가를-위한-상품-검색-(혁))
   * [[GET] 복용제품 등록 위한 정보 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BGET%5D-%EB%B3%B5%EC%9A%A9%EC%A0%9C%ED%92%88%EB%93%B1%EB%A1%9D%EC%9C%84%ED%95%9C%EC%A0%95%EB%B3%B4-_%EB%8B%A4%EC%9D%80)
   * [[POST] 현재 복용제품 추가 - 다은](https://github.com/CareDirection/CareDirection-Server/wiki/%5BPOST%5D-%ED%98%84%EC%9E%AC%EB%B3%B5%EC%9A%A9%EC%A0%9C%ED%92%88%EC%B6%94%EA%B0%80-_%EB%8B%A4%EC%9D%80)
