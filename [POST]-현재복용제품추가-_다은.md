@@ -12,7 +12,11 @@
 | ------ | ------ | ------ | --------- |
 | product_idx  |   복용제품으로 등록하려는 제품 idx    | Int |  NOT-NULL   |
 
-token : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6IjMifQ.-KEfwDT3c7yMpSO3ujWo_oZLa2cEHyKriDts_2BEvfg
+### 요청 헤더
+
+```json
+token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkeCI6IjMifQ.-KEfwDT3c7yMpSO3ujWo_oZLa2cEHyKriDts_2BEvfg"
+```
 
 ### 요청 바디
 - 시작예정일 String 값, 형식은 "yyyy-MM-dd"
